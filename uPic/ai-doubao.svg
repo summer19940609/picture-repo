@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="56 16 400 400">
+  <!-- shoulders / body -->
+  <path d="M96 512 C110 430 170 396 256 396 C342 396 402 430 416 512 Z" fill="#f7c948" stroke="#5b3a29" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M168 512 C180 462 214 442 256 442 C298 442 332 462 344 512 Z" fill="#fde8d7"/>
+  <!-- hair back -->
+  <path d="M256 36 C140 36 84 128 88 246 C90 318 104 372 128 398 L384 398 C408 372 422 318 424 246 C428 128 372 36 256 36 Z" fill="#5b3a29"/>
+  <!-- ear -->
+  <circle cx="404" cy="252" r="34" fill="#f7c948" stroke="#5b3a29" stroke-width="12"/>
+  <!-- face -->
+  <path d="M256 84 C338 84 392 150 392 238 C392 330 332 396 256 396 C180 396 120 330 120 238 C120 150 174 84 256 84 Z" fill="#ffd93b"/>
+  <!-- fringe -->
+  <path d="M120 220 C116 130 176 70 256 70 C336 70 396 130 392 220 C360 150 316 128 256 128 C196 128 152 150 120 220 Z" fill="#5b3a29"/>
+  <!-- brows -->
+  <path d="M156 216 Q196 198 232 212" fill="none" stroke="#5b3a29" stroke-width="13" stroke-linecap="round"/>
+  <path d="M280 212 Q316 198 356 216" fill="none" stroke="#5b3a29" stroke-width="13" stroke-linecap="round"/>
+  <!-- eyes -->
+  <ellipse cx="194" cy="256" rx="30" ry="36" fill="#2b211c"/>
+  <ellipse cx="318" cy="256" rx="30" ry="36" fill="#2b211c"/>
+  <circle cx="184" cy="242" r="11" fill="#ffffff"/>
+  <circle cx="308" cy="242" r="11" fill="#ffffff"/>
+  <circle cx="204" cy="268" r="6" fill="#ffffff" opacity="0.85"/>
+  <circle cx="328" cy="268" r="6" fill="#ffffff" opacity="0.85"/>
+  <!-- lashes -->
+  <path d="M162 238 Q194 214 226 238" fill="none" stroke="#2b211c" stroke-width="12" stroke-linecap="round"/>
+  <path d="M286 238 Q318 214 350 238" fill="none" stroke="#2b211c" stroke-width="12" stroke-linecap="round"/>
+  <!-- nose & mouth -->
+  <path d="M256 282 Q264 296 254 304" fill="none" stroke="#d99a26" stroke-width="9" stroke-linecap="round"/>
+  <path d="M228 332 Q256 352 284 332" fill="none" stroke="#b5651d" stroke-width="11" stroke-linecap="round"/>
+  <!-- blush -->
+  <ellipse cx="162" cy="316" rx="26" ry="14" fill="#ffb3a0" opacity="0.8"/>
+  <ellipse cx="350" cy="316" rx="26" ry="14" fill="#ffb3a0" opacity="0.8"/>
+</svg>
